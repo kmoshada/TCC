@@ -1,0 +1,17 @@
+# Wi-Fi CSI
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+
+# Faster console: ~60 KB/s of CSV text at 100 packets/s needs more than 115200 baud.
+# Use the board's UART port (not the native USB port) for this baud rate to apply.
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+
+# 1 ms tick -> more accurate ping interval / task timing
+CONFIG_FREERTOS_HZ=1000
+
+# Keep Wi-Fi throughput/latency high
+CONFIG_ESP_WIFI_STATIC_RX_BUFFER_NUM=16
+CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=64
+
+# Run at full speed
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
