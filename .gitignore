@@ -1,3 +1,5 @@
 */build/*
 */.opencode/*
 */.vscode/*
+*csi_derived_*
+*/data/*

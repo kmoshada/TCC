@@ -38,7 +38,7 @@
 #define WIFI_PASSWORD           "370WIFI049"
 
 /* 10 ms = ~100 ping/s. If "dropped" or router replies fall short, use 20. */
-#define PING_INTERVAL_MS        10
+#define PING_INTERVAL_MS        5
 #define PING_TIMEOUT_MS         1000
 #define PING_DATA_SIZE          32
 

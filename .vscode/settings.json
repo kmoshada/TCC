@@ -1,3 +1,17 @@
 {
-    "cmake.sourceDirectory": "/home/km/Developments/TCC/csi_recv"
+    "cmake.sourceDirectory": "/home/km/Developments/TCC/esp32_code",
+    "idf.currentSetup": "/home/km/.espressif/v5.5.6/esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "ADF_PATH": "/home/km/.espressif/tools"
+    },
+    "clangd.path": "/home/km/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/home/km/Developments/TCC/build"
+    ],
+    "idf.port": "/dev/ttyACM0"
 }
