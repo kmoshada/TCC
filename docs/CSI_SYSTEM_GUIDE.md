@@ -302,3 +302,30 @@ And raise `min(200.0, ...)` and `BP_HIGH_HZ` in `csi_live2.py` to match the achi
   - Lower the ping rate by increasing `PING_INTERVAL_MS` in `app_main.c` (e.g., from `5` to `10` ms).
 - **Peak frequency missing in `dominant_frequency_hz`:**
   - Check that the machine's vibration frequency is inside `[BP_LOW_HZ, BP_HIGH_HZ]` and below `fs / 2` (see Section 6).
+
+---
+
+## 9. Choosing Your ML Model: Binary Classifier vs. CNN (and Research Context)
+
+### First: Clearing Up a Common Mix-Up
+- **Binary Classification** is the **problem type** (2 classes: `label = 0` Normal vs. `label = 1` Anomaly).
+- **CNN (Convolutional Neural Network)** is a **model architecture**—which can *itself* be used as a binary classifier (by ending with 1 sigmoid output), a multi-class classifier (e.g., Off / Normal / Unbalance / Bearing fault), or an autoencoder.
+
+So the real choice is **Classical Tabular Binary Classifier** vs. **CNN (Deep Learning)** vs. **One-Class Anomaly Detection**, depending on your dataset size and which CSV features you feed in.
+
+### Comparison for Your BuildGuard CSI Data
+
+| Approach | Input from Your CSVs | Best When | Pros & Cons |
+| :--- | :--- | :--- | :--- |
+| **1. Classical Binary Classifier** *(Random Forest, XGBoost, SVM, Logistic Regression)* | `csi_derived_*.csv` scalar & spectral features (`dominant_frequency_hz`, `rms_activity_score`, `fft_magnitude_json`, `rssi_mean_dbm`, `rssi_std_db`) | **Small–medium datasets** (a few minutes to a few hours of recording) and clear frequency/energy differences. | **Pros:** Fast to train on CPU, works well with small data, easy to interpret which frequencies matter.<br>**Cons:** Relies on your DSP pipeline (`4–45/90 Hz` band-pass + PCA) already capturing the fault. |
+| **2. 1D / 2D CNN Binary Classifier** | `bandpass_amplitude_window_json` or `calculated_csi_amplitude_window_json` (2D `subcarriers × time` matrix), or `pc1_waveform_json` / STFT spectrograms | **Larger datasets** with multiple environments, subtle fault shapes, or raw/multi-subcarrier patterns. | **Pros:** Learns spatial patterns across all subcarriers and time automatically without manual peak picking.<br>**Cons:** Needs more labeled data to avoid overfitting to a single room/router placement; slower to train. |
+| **3. Unsupervised / One-Class Anomaly Detection** *(Isolation Forest, One-Class SVM, Autoencoder)* | `csi_derived_*.csv` recorded **only** during Normal (`label = 0`) operation | You **cannot** safely break or simulate every possible machine fault in advance. | **Pros:** Only needs normal data; flags *any* unexpected frequency or RMS deviation as an anomaly.<br>**Cons:** Sensitive to environmental changes (e.g., people walking past) unless filtered out. |
+
+### Recommended Path for This Project
+1. **Start with a Classical Binary Classifier** (e.g., **Random Forest** or **XGBoost**) on `csi_derived_*.csv` using `dominant_frequency_hz`, `rms_activity_score`, and `fft_magnitude_json`. It is the fastest way to verify that your ESP32-S3 setup separates Normal (`0`) from Anomaly (`1`).
+2. **Move to a 1D/2D CNN** (with a binary sigmoid output) once you collect larger multi-session datasets and want the model to learn directly from `bandpass_amplitude_window_json` (subcarriers × time) or time-frequency spectrograms.
+3. **Always split train/test by time or recording session** (not random row shuffle!), because adjacent `1 s` windows from `csi_derived_*.csv` overlap by 9 seconds (`--window 10.0` with `--derived-interval 1.0`). Random splitting causes data leakage and fake 99% accuracy.
+
+### Research Context & References
+- **SenseFi Benchmark:** Jianfei Yang, Xinyan Chen, Han Zou, Dazhuo Wang, Chris Xiaoxuan Lu, Sumei Sun, and Lihua Xie, *"SenseFi: A Library and Benchmark on Deep-Learning-Empowered WiFi Human Sensing"* (`arXiv:2207.07859`, published in *Patterns*). Provides open-source PyTorch implementations and benchmarks comparing MLPs, CNNs, RNNs/LSTMs, and Transformers on Wi-Fi CSI matrices (`xyanchen/WiFi-CSI-Sensing-Benchmark`).
+- **Wi-Fi CSI Industrial Vibration & Fault Sensing Literature:** Prior studies on contactless Wi-Fi CSI vibration monitoring commonly apply band-pass/high-pass filtering (to remove slow human motion) and PCA/STFT spectrograms, then compare classical classifiers (SVM, Random Forest) against 1D/2D CNNs and CNN-LSTM hybrids for motor imbalance, misalignment, and anomaly detection.
