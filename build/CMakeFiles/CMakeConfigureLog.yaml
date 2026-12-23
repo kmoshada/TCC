@@ -1,0 +1,3014 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+      - "/bin/"
+    searched_directories:
+      - "/home/km/.local/bin/uname"
+      - "/home/km/.opencode/bin/uname"
+      - "/home/km/.local/share/pnpm/bin/uname"
+      - "/usr/lib/jvm/java-21-openjdk/bin/uname"
+      - "/usr/local/cuda/bin/uname"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/uname"
+      - "/home/km/.juliaup/bin/uname"
+      - "/home/km/bin/uname"
+      - "/usr/share/Modules/bin/uname"
+      - "/usr/lib64/ccache/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      The system is: Linux - 7.3.8-200.fc44.x86_64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/home/km/.local/bin/ninja-build"
+      - "/home/km/.local/bin/ninja"
+      - "/home/km/.local/bin/samu"
+      - "/home/km/.opencode/bin/ninja-build"
+      - "/home/km/.opencode/bin/ninja"
+      - "/home/km/.opencode/bin/samu"
+      - "/home/km/.local/share/pnpm/bin/ninja-build"
+      - "/home/km/.local/share/pnpm/bin/ninja"
+      - "/home/km/.local/share/pnpm/bin/samu"
+      - "/usr/lib/jvm/java-21-openjdk/bin/ninja-build"
+      - "/usr/lib/jvm/java-21-openjdk/bin/ninja"
+      - "/usr/lib/jvm/java-21-openjdk/bin/samu"
+      - "/usr/local/cuda/bin/ninja-build"
+      - "/usr/local/cuda/bin/ninja"
+      - "/usr/local/cuda/bin/samu"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/ninja-build"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/ninja"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/samu"
+      - "/home/km/.juliaup/bin/ninja-build"
+      - "/home/km/.juliaup/bin/ninja"
+      - "/home/km/.juliaup/bin/samu"
+      - "/home/km/bin/ninja-build"
+      - "/home/km/bin/ninja"
+      - "/home/km/bin/samu"
+      - "/usr/share/Modules/bin/ninja-build"
+      - "/usr/share/Modules/bin/ninja"
+      - "/usr/share/Modules/bin/samu"
+      - "/usr/lib64/ccache/ninja-build"
+      - "/usr/lib64/ccache/ninja"
+      - "/usr/lib64/ccache/samu"
+      - "/usr/local/bin/ninja-build"
+      - "/usr/local/bin/ninja"
+      - "/usr/local/bin/samu"
+    found: "/usr/bin/ninja-build"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
+      
+      The C compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdC/CMakeCCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting C compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    found: "/usr/bin/link"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.opencode/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-nm"
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-nm"
+      - "/home/km/.local/bin/llvm-nm"
+      - "/home/km/.opencode/bin/llvm-nm"
+      - "/home/km/.local/share/pnpm/bin/llvm-nm"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-nm"
+      - "/usr/local/cuda/bin/llvm-nm"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-nm"
+      - "/home/km/.juliaup/bin/llvm-nm"
+      - "/home/km/bin/llvm-nm"
+      - "/usr/share/Modules/bin/llvm-nm"
+      - "/usr/lib64/ccache/llvm-nm"
+      - "/usr/local/bin/llvm-nm"
+      - "/var/lib/snapd/snap/bin/llvm-nm"
+      - "/home/km/Developments/Source/flutter/bin/llvm-nm"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-nm"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+      - "link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.opencode/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: "/usr/bin/link"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-mt"
+      - "mt"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-mt"
+      - "/home/km/.local/bin/llvm-mt"
+      - "/home/km/.opencode/bin/llvm-mt"
+      - "/home/km/.local/share/pnpm/bin/llvm-mt"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-mt"
+      - "/usr/local/cuda/bin/llvm-mt"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-mt"
+      - "/home/km/.juliaup/bin/llvm-mt"
+      - "/home/km/bin/llvm-mt"
+      - "/usr/share/Modules/bin/llvm-mt"
+      - "/usr/lib64/ccache/llvm-mt"
+      - "/usr/local/bin/llvm-mt"
+      - "/var/lib/snapd/snap/bin/llvm-mt"
+      - "/home/km/Developments/Source/flutter/bin/llvm-mt"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-mt"
+      - "/usr/bin/mt"
+      - "/home/km/.local/bin/mt"
+      - "/home/km/.opencode/bin/mt"
+      - "/home/km/.local/share/pnpm/bin/mt"
+      - "/usr/lib/jvm/java-21-openjdk/bin/mt"
+      - "/usr/local/cuda/bin/mt"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/mt"
+      - "/home/km/.juliaup/bin/mt"
+      - "/home/km/bin/mt"
+      - "/usr/share/Modules/bin/mt"
+      - "/usr/lib64/ccache/mt"
+      - "/usr/local/bin/mt"
+      - "/var/lib/snapd/snap/bin/mt"
+      - "/home/km/Developments/Source/flutter/bin/mt"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-lib"
+      - "lib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-lib"
+      - "/home/km/.local/bin/llvm-lib"
+      - "/home/km/.opencode/bin/llvm-lib"
+      - "/home/km/.local/share/pnpm/bin/llvm-lib"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-lib"
+      - "/usr/local/cuda/bin/llvm-lib"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-lib"
+      - "/home/km/.juliaup/bin/llvm-lib"
+      - "/home/km/bin/llvm-lib"
+      - "/usr/share/Modules/bin/llvm-lib"
+      - "/usr/lib64/ccache/llvm-lib"
+      - "/usr/local/bin/llvm-lib"
+      - "/var/lib/snapd/snap/bin/llvm-lib"
+      - "/home/km/Developments/Source/flutter/bin/llvm-lib"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-lib"
+      - "/usr/bin/lib"
+      - "/home/km/.local/bin/lib"
+      - "/home/km/.opencode/bin/lib"
+      - "/home/km/.local/share/pnpm/bin/lib"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lib"
+      - "/usr/local/cuda/bin/lib"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lib"
+      - "/home/km/.juliaup/bin/lib"
+      - "/home/km/bin/lib"
+      - "/usr/share/Modules/bin/lib"
+      - "/usr/lib64/ccache/lib"
+      - "/usr/local/bin/lib"
+      - "/var/lib/snapd/snap/bin/lib"
+      - "/home/km/Developments/Source/flutter/bin/lib"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lib"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ar-22.1"
+      - "llvm-ar-22"
+      - "llvm-ar22"
+      - "llvm-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-ar-22.1"
+      - "/home/km/.local/bin/llvm-ar-22.1"
+      - "/home/km/.opencode/bin/llvm-ar-22.1"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar-22.1"
+      - "/usr/local/cuda/bin/llvm-ar-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar-22.1"
+      - "/home/km/.juliaup/bin/llvm-ar-22.1"
+      - "/home/km/bin/llvm-ar-22.1"
+      - "/usr/share/Modules/bin/llvm-ar-22.1"
+      - "/usr/lib64/ccache/llvm-ar-22.1"
+      - "/usr/local/bin/llvm-ar-22.1"
+      - "/var/lib/snapd/snap/bin/llvm-ar-22.1"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar-22.1"
+      - "/usr/bin/llvm-ar-22"
+      - "/home/km/.local/bin/llvm-ar-22"
+      - "/home/km/.opencode/bin/llvm-ar-22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar-22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar-22"
+      - "/usr/local/cuda/bin/llvm-ar-22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar-22"
+      - "/home/km/.juliaup/bin/llvm-ar-22"
+      - "/home/km/bin/llvm-ar-22"
+      - "/usr/share/Modules/bin/llvm-ar-22"
+      - "/usr/lib64/ccache/llvm-ar-22"
+      - "/usr/local/bin/llvm-ar-22"
+      - "/var/lib/snapd/snap/bin/llvm-ar-22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar-22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar-22"
+      - "/usr/bin/llvm-ar22"
+      - "/home/km/.local/bin/llvm-ar22"
+      - "/home/km/.opencode/bin/llvm-ar22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar22"
+      - "/usr/local/cuda/bin/llvm-ar22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar22"
+      - "/home/km/.juliaup/bin/llvm-ar22"
+      - "/home/km/bin/llvm-ar22"
+      - "/usr/share/Modules/bin/llvm-ar22"
+      - "/usr/lib64/ccache/llvm-ar22"
+      - "/usr/local/bin/llvm-ar22"
+      - "/var/lib/snapd/snap/bin/llvm-ar22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar22"
+      - "/usr/bin/llvm-ar"
+      - "/home/km/.local/bin/llvm-ar"
+      - "/home/km/.opencode/bin/llvm-ar"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar"
+      - "/usr/local/cuda/bin/llvm-ar"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar"
+      - "/home/km/.juliaup/bin/llvm-ar"
+      - "/home/km/bin/llvm-ar"
+      - "/usr/share/Modules/bin/llvm-ar"
+      - "/usr/lib64/ccache/llvm-ar"
+      - "/usr/local/bin/llvm-ar"
+      - "/var/lib/snapd/snap/bin/llvm-ar"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ranlib-22.1"
+      - "llvm-ranlib-22"
+      - "llvm-ranlib22"
+      - "llvm-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/bin/llvm-ranlib-22.1"
+      - "/home/km/.opencode/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib-22.1"
+      - "/usr/local/cuda/bin/llvm-ranlib-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib-22.1"
+      - "/home/km/.juliaup/bin/llvm-ranlib-22.1"
+      - "/home/km/bin/llvm-ranlib-22.1"
+      - "/usr/share/Modules/bin/llvm-ranlib-22.1"
+      - "/usr/lib64/ccache/llvm-ranlib-22.1"
+      - "/usr/local/bin/llvm-ranlib-22.1"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib-22.1"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib-22.1"
+      - "/usr/bin/llvm-ranlib-22"
+      - "/home/km/.local/bin/llvm-ranlib-22"
+      - "/home/km/.opencode/bin/llvm-ranlib-22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib-22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib-22"
+      - "/usr/local/cuda/bin/llvm-ranlib-22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib-22"
+      - "/home/km/.juliaup/bin/llvm-ranlib-22"
+      - "/home/km/bin/llvm-ranlib-22"
+      - "/usr/share/Modules/bin/llvm-ranlib-22"
+      - "/usr/lib64/ccache/llvm-ranlib-22"
+      - "/usr/local/bin/llvm-ranlib-22"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib-22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib-22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib-22"
+      - "/usr/bin/llvm-ranlib22"
+      - "/home/km/.local/bin/llvm-ranlib22"
+      - "/home/km/.opencode/bin/llvm-ranlib22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib22"
+      - "/usr/local/cuda/bin/llvm-ranlib22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib22"
+      - "/home/km/.juliaup/bin/llvm-ranlib22"
+      - "/home/km/bin/llvm-ranlib22"
+      - "/usr/share/Modules/bin/llvm-ranlib22"
+      - "/usr/lib64/ccache/llvm-ranlib22"
+      - "/usr/local/bin/llvm-ranlib22"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib22"
+      - "/usr/bin/llvm-ranlib"
+      - "/home/km/.local/bin/llvm-ranlib"
+      - "/home/km/.opencode/bin/llvm-ranlib"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib"
+      - "/usr/local/cuda/bin/llvm-ranlib"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib"
+      - "/home/km/.juliaup/bin/llvm-ranlib"
+      - "/home/km/bin/llvm-ranlib"
+      - "/usr/share/Modules/bin/llvm-ranlib"
+      - "/usr/lib64/ccache/llvm-ranlib"
+      - "/usr/local/bin/llvm-ranlib"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-22.1"
+      - "clang-scan-deps-22"
+      - "clang-scan-deps22"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/bin/clang-scan-deps-22.1"
+      - "/home/km/.opencode/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/share/pnpm/bin/clang-scan-deps-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/clang-scan-deps-22.1"
+      - "/usr/local/cuda/bin/clang-scan-deps-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/clang-scan-deps-22.1"
+      - "/home/km/.juliaup/bin/clang-scan-deps-22.1"
+      - "/home/km/bin/clang-scan-deps-22.1"
+      - "/usr/share/Modules/bin/clang-scan-deps-22.1"
+      - "/usr/lib64/ccache/clang-scan-deps-22.1"
+      - "/usr/local/bin/clang-scan-deps-22.1"
+      - "/var/lib/snapd/snap/bin/clang-scan-deps-22.1"
+      - "/home/km/Developments/Source/flutter/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/clang-scan-deps-22.1"
+    found: "/usr/bin/clang-scan-deps-22"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdCXX/CMakeCXXCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.opencode/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ar-22.1"
+      - "llvm-ar-22"
+      - "llvm-ar22"
+      - "llvm-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-ar-22.1"
+      - "/home/km/.local/bin/llvm-ar-22.1"
+      - "/home/km/.opencode/bin/llvm-ar-22.1"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar-22.1"
+      - "/usr/local/cuda/bin/llvm-ar-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar-22.1"
+      - "/home/km/.juliaup/bin/llvm-ar-22.1"
+      - "/home/km/bin/llvm-ar-22.1"
+      - "/usr/share/Modules/bin/llvm-ar-22.1"
+      - "/usr/lib64/ccache/llvm-ar-22.1"
+      - "/usr/local/bin/llvm-ar-22.1"
+      - "/var/lib/snapd/snap/bin/llvm-ar-22.1"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar-22.1"
+      - "/usr/bin/llvm-ar-22"
+      - "/home/km/.local/bin/llvm-ar-22"
+      - "/home/km/.opencode/bin/llvm-ar-22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar-22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar-22"
+      - "/usr/local/cuda/bin/llvm-ar-22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar-22"
+      - "/home/km/.juliaup/bin/llvm-ar-22"
+      - "/home/km/bin/llvm-ar-22"
+      - "/usr/share/Modules/bin/llvm-ar-22"
+      - "/usr/lib64/ccache/llvm-ar-22"
+      - "/usr/local/bin/llvm-ar-22"
+      - "/var/lib/snapd/snap/bin/llvm-ar-22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar-22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar-22"
+      - "/usr/bin/llvm-ar22"
+      - "/home/km/.local/bin/llvm-ar22"
+      - "/home/km/.opencode/bin/llvm-ar22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar22"
+      - "/usr/local/cuda/bin/llvm-ar22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar22"
+      - "/home/km/.juliaup/bin/llvm-ar22"
+      - "/home/km/bin/llvm-ar22"
+      - "/usr/share/Modules/bin/llvm-ar22"
+      - "/usr/lib64/ccache/llvm-ar22"
+      - "/usr/local/bin/llvm-ar22"
+      - "/var/lib/snapd/snap/bin/llvm-ar22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar22"
+      - "/usr/bin/llvm-ar"
+      - "/home/km/.local/bin/llvm-ar"
+      - "/home/km/.opencode/bin/llvm-ar"
+      - "/home/km/.local/share/pnpm/bin/llvm-ar"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ar"
+      - "/usr/local/cuda/bin/llvm-ar"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ar"
+      - "/home/km/.juliaup/bin/llvm-ar"
+      - "/home/km/bin/llvm-ar"
+      - "/usr/share/Modules/bin/llvm-ar"
+      - "/usr/lib64/ccache/llvm-ar"
+      - "/usr/local/bin/llvm-ar"
+      - "/var/lib/snapd/snap/bin/llvm-ar"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ar"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ar"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ranlib-22.1"
+      - "llvm-ranlib-22"
+      - "llvm-ranlib22"
+      - "llvm-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/bin/llvm-ranlib-22.1"
+      - "/home/km/.opencode/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib-22.1"
+      - "/usr/local/cuda/bin/llvm-ranlib-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib-22.1"
+      - "/home/km/.juliaup/bin/llvm-ranlib-22.1"
+      - "/home/km/bin/llvm-ranlib-22.1"
+      - "/usr/share/Modules/bin/llvm-ranlib-22.1"
+      - "/usr/lib64/ccache/llvm-ranlib-22.1"
+      - "/usr/local/bin/llvm-ranlib-22.1"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib-22.1"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib-22.1"
+      - "/usr/bin/llvm-ranlib-22"
+      - "/home/km/.local/bin/llvm-ranlib-22"
+      - "/home/km/.opencode/bin/llvm-ranlib-22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib-22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib-22"
+      - "/usr/local/cuda/bin/llvm-ranlib-22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib-22"
+      - "/home/km/.juliaup/bin/llvm-ranlib-22"
+      - "/home/km/bin/llvm-ranlib-22"
+      - "/usr/share/Modules/bin/llvm-ranlib-22"
+      - "/usr/lib64/ccache/llvm-ranlib-22"
+      - "/usr/local/bin/llvm-ranlib-22"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib-22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib-22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib-22"
+      - "/usr/bin/llvm-ranlib22"
+      - "/home/km/.local/bin/llvm-ranlib22"
+      - "/home/km/.opencode/bin/llvm-ranlib22"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib22"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib22"
+      - "/usr/local/cuda/bin/llvm-ranlib22"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib22"
+      - "/home/km/.juliaup/bin/llvm-ranlib22"
+      - "/home/km/bin/llvm-ranlib22"
+      - "/usr/share/Modules/bin/llvm-ranlib22"
+      - "/usr/lib64/ccache/llvm-ranlib22"
+      - "/usr/local/bin/llvm-ranlib22"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib22"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib22"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib22"
+      - "/usr/bin/llvm-ranlib"
+      - "/home/km/.local/bin/llvm-ranlib"
+      - "/home/km/.opencode/bin/llvm-ranlib"
+      - "/home/km/.local/share/pnpm/bin/llvm-ranlib"
+      - "/usr/lib/jvm/java-21-openjdk/bin/llvm-ranlib"
+      - "/usr/local/cuda/bin/llvm-ranlib"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/llvm-ranlib"
+      - "/home/km/.juliaup/bin/llvm-ranlib"
+      - "/home/km/bin/llvm-ranlib"
+      - "/usr/share/Modules/bin/llvm-ranlib"
+      - "/usr/lib64/ccache/llvm-ranlib"
+      - "/usr/local/bin/llvm-ranlib"
+      - "/var/lib/snapd/snap/bin/llvm-ranlib"
+      - "/home/km/Developments/Source/flutter/bin/llvm-ranlib"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/llvm-ranlib"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-22.1"
+      - "clang-scan-deps-22"
+      - "clang-scan-deps22"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.opencode/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/bin/clang-scan-deps-22.1"
+      - "/home/km/.opencode/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/share/pnpm/bin/clang-scan-deps-22.1"
+      - "/usr/lib/jvm/java-21-openjdk/bin/clang-scan-deps-22.1"
+      - "/usr/local/cuda/bin/clang-scan-deps-22.1"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/clang-scan-deps-22.1"
+      - "/home/km/.juliaup/bin/clang-scan-deps-22.1"
+      - "/home/km/bin/clang-scan-deps-22.1"
+      - "/usr/share/Modules/bin/clang-scan-deps-22.1"
+      - "/usr/lib64/ccache/clang-scan-deps-22.1"
+      - "/usr/local/bin/clang-scan-deps-22.1"
+      - "/var/lib/snapd/snap/bin/clang-scan-deps-22.1"
+      - "/home/km/Developments/Source/flutter/bin/clang-scan-deps-22.1"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/clang-scan-deps-22.1"
+    found: "/usr/bin/clang-scan-deps-22"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.opencode/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-OrWGs5"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-OrWGs5"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-OrWGs5'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_c5242
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_c5242.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        [2/2] : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_c5242.dir/CMakeCCompilerABI.c.o -o cmTC_c5242   && :
+        FAILED: [code=1] cmTC_c5242 
+        : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_c5242.dir/CMakeCCompilerABI.c.o -o cmTC_c5242   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Check for working C compiler: /usr/bin/clang-cl"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-FBfDq2"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-FBfDq2"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-FBfDq2'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_33c7e
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_33c7e.dir/testCCompiler.c.o -c /home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-FBfDq2/testCCompiler.c
+        [2/2] : && /usr/bin/clang-cl   CMakeFiles/cmTC_33c7e.dir/testCCompiler.c.o -o cmTC_33c7e   && :
+        FAILED: [code=1] cmTC_33c7e 
+        : && /usr/bin/clang-cl   CMakeFiles/cmTC_33c7e.dir/testCCompiler.c.o -o cmTC_33c7e   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
+      
+      The C compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdC/CMakeCCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting C compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    found: "/usr/bin/link"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdCXX/CMakeCXXCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-VmT19n"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-VmT19n"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-VmT19n'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_4dc7e
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_4dc7e.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        [2/2] : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_4dc7e.dir/CMakeCCompilerABI.c.o -o cmTC_4dc7e   && :
+        FAILED: [code=1] cmTC_4dc7e 
+        : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_4dc7e.dir/CMakeCCompilerABI.c.o -o cmTC_4dc7e   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Check for working C compiler: /usr/bin/clang-cl"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-adeH85"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-adeH85"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-adeH85'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_2e1fa
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_2e1fa.dir/testCCompiler.c.o -c /home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-adeH85/testCCompiler.c
+        [2/2] : && /usr/bin/clang-cl   CMakeFiles/cmTC_2e1fa.dir/testCCompiler.c.o -o cmTC_2e1fa   && :
+        FAILED: [code=1] cmTC_2e1fa 
+        : && /usr/bin/clang-cl   CMakeFiles/cmTC_2e1fa.dir/testCCompiler.c.o -o cmTC_2e1fa   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
+      
+      The C compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdC/CMakeCCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting C compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    found: "/usr/bin/link"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+      clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+      clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/clang-cl 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is Clang, found in:
+        /home/km/Developments/TCC/build/CMakeFiles/4.3.0/CompilerIdCXX/CMakeCXXCompilerId.obj
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1347 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:12 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        Note: including file: ./foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:12 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/km/.local/bin/"
+      - "/home/km/.local/share/pnpm/bin/"
+      - "/usr/lib/jvm/java-21-openjdk/bin/"
+      - "/usr/local/cuda/bin/"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/"
+      - "/home/km/.juliaup/bin/"
+      - "/home/km/bin/"
+      - "/usr/share/Modules/bin/"
+      - "/usr/lib64/ccache/"
+      - "/usr/local/bin/"
+      - "/var/lib/snapd/snap/bin/"
+      - "/home/km/Developments/Source/flutter/bin/"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/"
+    searched_directories:
+      - "/usr/bin/lld-link"
+      - "/home/km/.local/bin/lld-link"
+      - "/home/km/.local/share/pnpm/bin/lld-link"
+      - "/usr/lib/jvm/java-21-openjdk/bin/lld-link"
+      - "/usr/local/cuda/bin/lld-link"
+      - "/home/km/.nvm/versions/node/v24.21.0/bin/lld-link"
+      - "/home/km/.juliaup/bin/lld-link"
+      - "/home/km/bin/lld-link"
+      - "/usr/share/Modules/bin/lld-link"
+      - "/usr/lib64/ccache/lld-link"
+      - "/usr/local/bin/lld-link"
+      - "/var/lib/snapd/snap/bin/lld-link"
+      - "/home/km/Developments/Source/flutter/bin/lld-link"
+      - "/home/km/.local/share/JetBrains/Toolbox/scripts/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/.local/share/pnpm/bin"
+        - "/home/km/.nvm/versions/node/v24.21.0/bin"
+        - "/home/km/.local/bin"
+        - "/usr/lib/jvm/java-21-openjdk/bin"
+        - "/usr/local/cuda/bin"
+        - "/home/km/.juliaup/bin"
+        - "/home/km/.local/bin"
+        - "/home/km/bin"
+        - "/usr/share/Modules/bin"
+        - "/usr/lib64/ccache"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/snapd/snap/bin"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/km/Developments/Source/flutter/bin"
+        - "/home/km/.local/share/JetBrains/Toolbox/scripts"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-eZL1j1"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-eZL1j1"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-eZL1j1'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_ac902
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_ac902.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        [2/2] : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_ac902.dir/CMakeCCompilerABI.c.o -o cmTC_ac902   && :
+        FAILED: [code=1] cmTC_ac902 
+        : && /usr/bin/clang-cl  -Wl,-v CMakeFiles/cmTC_ac902.dir/CMakeCCompilerABI.c.o -o cmTC_ac902   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeTestCCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:12 (project)"
+    checks:
+      - "Check for working C compiler: /usr/bin/clang-cl"
+    directories:
+      source: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-HbIVIf"
+      binary: "/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-HbIVIf"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-22"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-HbIVIf'
+        
+        Run Build Command(s): /usr/bin/ninja-build -v cmTC_e946f
+        [1/2] /usr/bin/clang-cl -D_MBCS   -o CMakeFiles/cmTC_e946f.dir/testCCompiler.c.o -c /home/km/Developments/TCC/build/CMakeFiles/CMakeScratch/TryCompile-HbIVIf/testCCompiler.c
+        [2/2] : && /usr/bin/clang-cl   CMakeFiles/cmTC_e946f.dir/testCCompiler.c.o -o cmTC_e946f   && :
+        FAILED: [code=1] cmTC_e946f 
+        : && /usr/bin/clang-cl   CMakeFiles/cmTC_e946f.dir/testCCompiler.c.o -o cmTC_e946f   && :
+        clang-cl: warning: unable to find a Visual Studio installation; try running Clang from a developer command prompt [-Wmsvc-not-found]
+        clang-cl: error: unable to execute command: posix_spawn failed: No such file or directory
+        clang-cl: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+...
