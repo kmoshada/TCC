@@ -1,25 +1,27 @@
 /*
- * BuildGuard CSI - Machine Vibration Data Collector (v2.1)
+ * BuildGuard CSI - Machine Vibration Data Collector (v2.2)
  *
  * Receiver:    ESP32-S3
  * Transmitter: Wi-Fi router (replies to ICMP pings sent by the ESP32)
  * ESP-IDF:     5.x
+ * menuconfig:  CONFIG_FREERTOS_HZ=1000, console UART baud 921600
  */
 
 #include <stdio.h>
 #include <stdint.h>
 #include <stdbool.h>
+#include <stdatomic.h>
 #include <string.h>
 #include <inttypes.h>
 #include <stdlib.h>
 
+#include "sdkconfig.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "freertos/queue.h"
 #include "freertos/event_groups.h"
-#include "freertos/semphr.h" /* [UPDATE 1] Added for stdout thread-safety */
+#include "freertos/semphr.h"
 
-#include "esp_system.h"
 #include "esp_event.h"
 #include "esp_log.h"
 #include "esp_timer.h"
@@ -28,22 +30,24 @@
 #include "nvs_flash.h"
 #include "esp_err.h"
 
-#include "lwip/ip4_addr.h"
 #include "lwip/ip_addr.h"
 #include "ping/ping_sock.h"
 
-/* ===================== USER SETTINGS ===================== */
-/* [UPDATE 1] Added for stdout thread-safety */
-#define WIFI_SSID               "SLT-ADSL-70049"
-#define WIFI_PASSWORD           "370WIFI049"
+#include "secrets.h"
 
-/* 10 ms = ~100 ping/s. If "dropped" or router replies fall short, use 20. */
-#define PING_INTERVAL_MS        5
+#if CONFIG_FREERTOS_HZ != 1000
+#error "Set CONFIG_FREERTOS_HZ to 1000 in menuconfig"
+#endif
+
+/* ===================== USER SETTINGS ===================== */
+
+/* 10 = ~100 ping/s (vibration below ~45 Hz). 5 = ~200 ping/s for faster machines. */
+#define PING_INTERVAL_MS        10
 #define PING_TIMEOUT_MS         1000
 #define PING_DATA_SIZE          32
 
-/* 1 = keep only frames sent by the router (recommended) */
-#define FILTER_BY_ROUTER_MAC    1
+/* 1 = keep only frames from the router that are addressed to this ESP32 */
+#define FILTER_BY_MAC           1
 
 /* 0 = L-LTF only (fixed 128 bytes, recommended). 1 = also HT-LTF (variable length) */
 #define CSI_USE_HTLTF           0
@@ -61,15 +65,15 @@ static const char *TAG = "BUILDGUARD_CSI";
 
 static QueueHandle_t       csi_queue;
 static EventGroupHandle_t  wifi_event_group;
-static SemaphoreHandle_t   stdout_mutex; /* [UPDATE 1] Prevents CSI/STAT/INFO serial collisions */
+static SemaphoreHandle_t   stdout_mutex;    /* keeps CSI/STAT/INFO lines whole */
 
-static volatile uint32_t   packet_id       = 0;
-static volatile uint32_t   rx_count        = 0;
-static volatile uint32_t   dropped_frames  = 0;
-static volatile uint32_t   filtered_frames = 0;
-static volatile bool       wifi_connected  = false;
+static uint32_t            packet_id;       /* used only by the CSI callback */
+static atomic_uint         rx_count;
+static atomic_uint         dropped_frames;
+static atomic_uint         filtered_frames;
 
 static uint8_t             router_bssid[6];
+static uint8_t             own_mac[6];
 static volatile bool       bssid_valid     = false;
 
 static ip_addr_t           ping_target;
@@ -111,9 +115,11 @@ static void csi_rx_callback(void *ctx, wifi_csi_info_t *info)
         return;
     }
 
-#if FILTER_BY_ROUTER_MAC
-    if (!bssid_valid || memcmp(info->mac, router_bssid, 6) != 0) {
-        filtered_frames++;
+#if FILTER_BY_MAC
+    if (!bssid_valid ||
+        memcmp(info->mac, router_bssid, 6) != 0 ||
+        memcmp(info->dmac, own_mac, 6) != 0) {
+        atomic_fetch_add(&filtered_frames, 1);
         return;
     }
 #endif
@@ -132,9 +138,9 @@ static void csi_rx_callback(void *ctx, wifi_csi_info_t *info)
     memcpy(frame.data, info->buf, info->len);
 
     if (xQueueSend(csi_queue, &frame, 0) == pdTRUE) {
-        rx_count++;
+        atomic_fetch_add(&rx_count, 1);
     } else {
-        dropped_frames++;
+        atomic_fetch_add(&dropped_frames, 1);
     }
 }
 
@@ -145,7 +151,7 @@ static void csi_print_task(void *arg)
     (void)arg;
 
     static char line_buf[LINE_BUF_SIZE];
-    csi_frame_t f;
+    static csi_frame_t f;
 
     while (1) {
         if (xQueueReceive(csi_queue, &f, portMAX_DELAY) != pdTRUE) {
@@ -172,7 +178,6 @@ static void csi_print_task(void *arg)
         }
         *p++ = '\n';
 
-        /* [UPDATE 1] Lock stdout so STAT/INFO lines never split a CSI line */
         if (xSemaphoreTake(stdout_mutex, pdMS_TO_TICKS(50)) == pdTRUE) {
             fwrite(line_buf, 1, (size_t)(p - line_buf), stdout);
             fflush(stdout);
@@ -189,14 +194,11 @@ static void wifi_event_handler(void *arg, esp_event_base_t event_base,
     (void)arg;
 
     if (event_base == WIFI_EVENT && event_id == WIFI_EVENT_STA_START) {
-        ESP_LOGI(TAG, "Wi-Fi started, connecting...");
         esp_wifi_connect();
     }
     else if (event_base == WIFI_EVENT && event_id == WIFI_EVENT_STA_DISCONNECTED) {
-        wifi_connected = false;
-        bssid_valid    = false;
+        bssid_valid = false;
         xEventGroupClearBits(wifi_event_group, WIFI_CONNECTED_BIT);
-        ESP_LOGW(TAG, "Wi-Fi disconnected, reconnecting...");
         esp_wifi_connect();
     }
     else if (event_base == IP_EVENT && event_id == IP_EVENT_STA_GOT_IP) {
@@ -213,7 +215,6 @@ static void wifi_event_handler(void *arg, esp_event_base_t event_base,
             memcpy(router_bssid, ap.bssid, 6);
             bssid_valid = true;
 
-            /* [UPDATE 1] Guard INFO print with stdout_mutex */
             if (xSemaphoreTake(stdout_mutex, pdMS_TO_TICKS(100)) == pdTRUE) {
                 printf("INFO,bssid,%02x:%02x:%02x:%02x:%02x:%02x,channel,%u,rssi,%d\n",
                        ap.bssid[0], ap.bssid[1], ap.bssid[2],
@@ -222,13 +223,8 @@ static void wifi_event_handler(void *arg, esp_event_base_t event_base,
                 fflush(stdout);
                 xSemaphoreGive(stdout_mutex);
             }
-        } else {
-            ESP_LOGW(TAG, "Could not read AP info; router filter inactive");
         }
 
-        wifi_connected = true;
-        ESP_LOGI(TAG, "ESP32 IP: " IPSTR "  Gateway: " IPSTR,
-                 IP2STR(&event->ip_info.ip), IP2STR(&event->ip_info.gw));
         xEventGroupSetBits(wifi_event_group, WIFI_CONNECTED_BIT);
     }
 }
@@ -246,7 +242,6 @@ static void wifi_init_sta(void)
                                                &wifi_event_handler, NULL));
     ESP_ERROR_CHECK(esp_event_handler_register(IP_EVENT, IP_EVENT_STA_GOT_IP,
                                                &wifi_event_handler, NULL));
-                                               
 
     wifi_config_t wifi_config = {0};
     strncpy((char *)wifi_config.sta.ssid, WIFI_SSID,
@@ -258,8 +253,7 @@ static void wifi_init_sta(void)
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_STA));
     ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &wifi_config));
 
-    /* [UPDATE 3] Removed WIFI_PROTOCOL_11B so legacy non-OFDM CCK frames are excluded */
-  /* ESP-IDF requires 11B in the bitmask alongside 11G | 11N */
+    /* Standard 802.11 b/g/n */
     ESP_ERROR_CHECK(esp_wifi_set_protocol(WIFI_IF_STA,
                     WIFI_PROTOCOL_11B | WIFI_PROTOCOL_11G | WIFI_PROTOCOL_11N));
     ESP_ERROR_CHECK(esp_wifi_set_bandwidth(WIFI_IF_STA, WIFI_BW20));
@@ -284,11 +278,11 @@ static void ping_trigger_task(void *arg)
     ping_config.timeout_ms  = PING_TIMEOUT_MS;
     ping_config.data_size   = PING_DATA_SIZE;
 
+    esp_ping_callbacks_t callbacks = {0};
     esp_ping_handle_t ping_handle = NULL;
-    ESP_ERROR_CHECK(esp_ping_new_session(&ping_config, NULL, &ping_handle));
+    ESP_ERROR_CHECK(esp_ping_new_session(&ping_config, &callbacks, &ping_handle));
     ESP_ERROR_CHECK(esp_ping_start(ping_handle));
 
-    ESP_LOGI(TAG, "Ping trigger running, interval %d ms", PING_INTERVAL_MS);
     vTaskDelete(NULL);
 }
 
@@ -299,13 +293,8 @@ static void csi_init(void)
     wifi_csi_config_t csi_config = {0};
 
     csi_config.lltf_en           = true;
-#if CSI_USE_HTLTF
-    csi_config.htltf_en          = true;
-    csi_config.stbc_htltf2_en    = true;
-#else
-    csi_config.htltf_en          = false;
-    csi_config.stbc_htltf2_en    = false;
-#endif
+    csi_config.htltf_en          = CSI_USE_HTLTF;
+    csi_config.stbc_htltf2_en    = CSI_USE_HTLTF;
     csi_config.ltf_merge_en      = true;
     csi_config.channel_filter_en = false;   /* keep per-subcarrier detail */
     csi_config.manu_scale        = false;
@@ -320,9 +309,8 @@ static void csi_init(void)
 
 void app_main(void)
 {
-    /* Keep the serial stream clean for the Python parser */
-    esp_log_level_set("*", ESP_LOG_WARN);
-    esp_log_level_set(TAG, ESP_LOG_INFO);
+    /* No ESP-IDF log lines in the data stream */
+    esp_log_level_set("*", ESP_LOG_NONE);
 
     esp_err_t ret = nvs_flash_init();
     if (ret == ESP_ERR_NVS_NO_FREE_PAGES ||
@@ -335,23 +323,24 @@ void app_main(void)
 
     csi_queue = xQueueCreate(CSI_QUEUE_SIZE, sizeof(csi_frame_t));
     wifi_event_group = xEventGroupCreate();
-    stdout_mutex = xSemaphoreCreateMutex(); /* [UPDATE 1] Initialize serial mutex */
+    stdout_mutex = xSemaphoreCreateMutex();
 
     if (csi_queue == NULL || wifi_event_group == NULL || stdout_mutex == NULL) {
-        ESP_LOGE(TAG, "Out of memory creating FreeRTOS primitives");
+        printf("INFO,error,out of memory\n");
         abort();
     }
 
     if (xTaskCreate(csi_print_task, "csi_print", 6144, NULL, 5, NULL) != pdPASS) {
-        ESP_LOGE(TAG, "Failed to create output task");
+        printf("INFO,error,%s output task failed\n", TAG);
         abort();
     }
 
     wifi_init_sta();
+    ESP_ERROR_CHECK(esp_wifi_get_mac(WIFI_IF_STA, own_mac));
     csi_init();
 
     if (xTaskCreate(ping_trigger_task, "ping_trigger", 4096, NULL, 4, NULL) != pdPASS) {
-        ESP_LOGE(TAG, "Failed to create ping task");
+        printf("INFO,error,%s ping task failed\n", TAG);
         abort();
     }
 
@@ -362,15 +351,16 @@ void app_main(void)
         vTaskDelay(pdMS_TO_TICKS(STAT_PERIOD_MS));
 
         int64_t  now_us = esp_timer_get_time();
-        uint32_t rx     = rx_count;
+        uint32_t rx     = atomic_load(&rx_count);
         float    rate   = (float)(rx - last_rx) * 1e6f / (float)(now_us - last_us);
         last_rx = rx;
         last_us = now_us;
 
-        /* [UPDATE 1] Guard STAT print with stdout_mutex */
         if (xSemaphoreTake(stdout_mutex, pdMS_TO_TICKS(100)) == pdTRUE) {
             printf("STAT,%" PRIu32 ",%" PRIu32 ",%" PRIu32 ",%" PRIu32 ",%.1f\n",
-                   (uint32_t)(now_us / 1000), rx, dropped_frames, filtered_frames, rate);
+                   (uint32_t)(now_us / 1000), rx,
+                   (uint32_t)atomic_load(&dropped_frames),
+                   (uint32_t)atomic_load(&filtered_frames), rate);
             fflush(stdout);
             xSemaphoreGive(stdout_mutex);
         }

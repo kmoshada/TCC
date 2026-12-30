@@ -1,5 +1,34 @@
-*/build/*
-*/.opencode/*
-*/.vscode/*
-*csi_derived_*
-*/data/*
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Packaged app
+build/
+dist/
+*.spec
+
+# Collected CSI and sensor data
+data/
+BuildGuardData/
+*.csv
+
+# Secrets and local settings
+.env
+config.json
+secrets.h
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
