@@ -10,8 +10,6 @@ and project documentation.
 | Path | Description |
 | --- | --- |
 | [`esp32_code/`](esp32_code/) | ESP32-S3 firmware (ESP-IDF) |
-| [`Python_pc_reciver/`](Python_pc_reciver/) | PC-side CSI receiver scripts |
-| [`Python_Visulizer/`](Python_Visulizer/) | CSI visualization script |
 | [`monitoring_tool/`](monitoring_tool/) | Desktop recording and monitoring app |
 | [`docs/`](docs/) | CSI system guides and research papers |
 
