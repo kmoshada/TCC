@@ -3,3 +3,4 @@
 */.vscode/*
 *csi_derived_*
 */data/*
+build/*
