@@ -1,0 +1,23 @@
+[project]
+name = "monitoring-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kmoshada", email = "kmoshada2@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.6.0",
+    "pyqtgraph>=0.14.0",
+    "pyserial>=3.5",
+    "pyside6>=6.12.1",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+monitoring-tool = "monitoring_tool:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
