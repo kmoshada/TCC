@@ -1,5 +1,5 @@
 """BuildGuard CSI desktop app: record, monitor, upload."""
-import json, multiprocessing as mp, queue, re, shutil, sys, threading
+import json, multiprocessing as mp, queue, re, shutil, sys, threading, time
 from collections import deque
 from datetime import datetime
 from pathlib import Path
@@ -7,7 +7,7 @@ import numpy as np
 import pyqtgraph as pg
 from PySide6 import QtCore, QtWidgets as W
 from serial.tools import list_ports
-import recorder, uploader
+import dsp, recorder, uploader
 
 
 class App(W.QMainWindow):
@@ -20,6 +20,10 @@ class App(W.QMainWindow):
         self.cfg, self.proc = uploader.load(), None
         self.points = deque(maxlen=3000)
         self.preview = mp.Value("b", False)
+        self.derived_path = None
+        self.derived_rows_saved = 0
+        self.last_derived_save = 0.0
+        self.derived_error = ""
         self.tabs = W.QTabWidget()
         self.setCentralWidget(self.tabs)
         self.build_record()
@@ -58,6 +62,16 @@ class App(W.QMainWindow):
         self.countdown = self.spin(0, 60, 5, " s")
         self.live = W.QCheckBox("Show live view")
         self.live.toggled.connect(self.toggle_live)
+        self.derived_save = W.QCheckBox("Save derived CSV")
+        self.derived_save.setToolTip("Save processed signal snapshots beside the raw recording.")
+        self.derived_save.toggled.connect(self.derived_toggled)
+        self.derived_interval = W.QDoubleSpinBox()
+        self.derived_interval.setRange(0.25, 60.0)
+        self.derived_interval.setDecimals(2)
+        self.derived_interval.setSingleStep(0.25)
+        self.derived_interval.setValue(1.0)
+        self.derived_interval.setSuffix(" s")
+        self.derived_interval.setEnabled(False)
         for name, widget in [("Port", self.port), ("Machine", self.machine), ("Label", self.label),
                              ("Note", self.note), ("Stop after", self.duration),
                              ("Start delay", self.countdown)]:
@@ -65,6 +79,8 @@ class App(W.QMainWindow):
         self.inputs = [self.port, self.machine, self.label, self.note, self.duration, self.countdown]
         form.addRow(self.button("Refresh ports", self.refresh_ports))
         form.addRow(self.live)
+        form.addRow(self.derived_save)
+        form.addRow("Derived snapshot interval", self.derived_interval)
         self.rec_btn = self.button("Start recording", lambda: self.start(True))
         self.mon_btn = self.button("Monitor without saving", lambda: self.start(False))
         self.stop_btn = self.button("Stop", self.stop)
@@ -177,15 +193,28 @@ class App(W.QMainWindow):
         self.duration.setValue(60)
         self.countdown.setValue(5)
         self.live.setChecked(False)
+        self.derived_save.setChecked(False)
+        self.derived_interval.setValue(1.0)
         for box, shown in zip(self.choices, [True, True, True, False]):
             box.setChecked(shown)
         self.refresh_app()
         self.health.setText("App reset to defaults")
 
     def toggle_live(self, on):
-        self.preview.value = on
         self.points.clear()
         self.plots.setVisible(on)
+        self.sync_preview()
+
+    def derived_toggled(self, on):
+        self.derived_interval.setEnabled(on)
+        self.sync_preview()
+
+    def derived_active(self):
+        return (self.proc is not None and getattr(self, "mode", None) == "Recording"
+                and self.derived_save.isChecked() and self.derived_path is not None)
+
+    def sync_preview(self):
+        self.preview.value = self.live.isChecked() or self.derived_active()
 
     def refresh_ports(self):
         self.port.clear()
@@ -217,16 +246,24 @@ class App(W.QMainWindow):
         if not save:
             self.live.setChecked(True)
         self.points.clear()
+        self.derived_path = path.with_name(f"{path.stem}_derived.csv") if save else None
+        self.derived_rows_saved = 0
+        self.last_derived_save = 0.0
+        self.derived_error = ""
         self.stop_event, self.out = mp.Event(), mp.Queue(maxsize=200)
         self.proc = mp.Process(target=recorder.run, daemon=True,
                                args=(dict(self.cfg), path, meta, self.stop_event, self.preview, self.out))
-        self.proc.start()
         self.mode = "Recording" if save else "Monitoring"
+        self.proc.start()
         self.set_busy(True)
+        self.sync_preview()
 
     def set_busy(self, busy):
         for w in self.inputs + [self.rec_btn, self.mon_btn, self.refresh_btn, self.reset_btn]:
             w.setEnabled(not busy)
+        self.derived_save.setEnabled(not busy or self.mode == "Recording")
+        self.derived_interval.setEnabled(
+            self.derived_save.isChecked() and (not busy or self.mode == "Recording"))
         self.stop_btn.setEnabled(busy)
 
     def stop(self):
@@ -249,22 +286,25 @@ class App(W.QMainWindow):
         except queue.Empty:
             if not alive:
                 return self.finish({"error": "Recorder stopped unexpectedly.", "saved": None})
-        if self.live.isChecked():
+        if self.live.isChecked() or self.derived_active():
             self.draw()
 
     def show_status(self, s):
         if s["countdown"]:
             return self.health.setText(f"Starting in {s['countdown']} s")
         low = "\nWarning: frame rate is low." if s["rate"] < self.cfg["min_rate"] else ""
+        derived_error = f"\nDerived CSV error: {self.derived_error}" if self.derived_error else ""
         self.health.setText(f"{self.mode}: {s['elapsed']:.0f} s\n{s['rate']:.0f} frames/s\n"
-                            f"{s['frames']} frames, {s['lost']} lost, {s['bad']} bad{low}")
+                            f"{s['frames']} frames, {s['lost']} lost, {s['bad']} bad{low}"
+                            f"{derived_error}")
 
     def draw(self):
         if len(self.points) < 100:
             return
         data = np.array(self.points)
         data = data[data[:, 0] >= data[-1, 0] - 10]
-        t, amp = data[:, 0], data[:, 2:]
+        t, rssi, raw_amp = data[:, 0], data[:, 2], data[:, 3:]
+        amp = raw_amp / data[:, 1, None]
         self.raw_line.setData(t, data[:, 1])
         self.show_range(3, t, data[:, 1])
         if len(t) < 100:
@@ -287,13 +327,37 @@ class App(W.QMainWindow):
         freq = np.fft.rfftfreq(len(x), step)
         self.spectrum.setData(freq[freq >= 1], mag[freq >= 1])
         self.show_range(2, freq[freq >= 1], mag[freq >= 1])
+        now = time.monotonic()
+        if (self.derived_active() and self.derived_path is not None
+                and now - self.last_derived_save >= self.derived_interval.value()):
+            payload = dsp.build_snapshot(t, raw_amp, rssi)
+            if payload is not None:
+                try:
+                    dsp.append_snapshot(self.derived_path, self.label.value(), payload)
+                except OSError as exc:
+                    self.derived_error = str(exc)
+                    self.derived_save.setChecked(False)
+                    self.health.setText(f"Derived CSV error: {exc}")
+                else:
+                    self.last_derived_save = now
+                    self.derived_rows_saved += 1
 
     def finish(self, result):
         self.proc.join(timeout=3)
         self.proc = None
         self.set_busy(False)
         saved = result["saved"]
-        self.health.setText(result["error"] or (f"Saved {Path(saved).name}" if saved else "Stopped"))
+        message = result["error"] or (f"Saved {Path(saved).name}" if saved else "Stopped")
+        if saved and self.derived_path is not None:
+            if self.derived_error:
+                message += f"\nDerived CSV error: {self.derived_error}"
+            elif self.derived_rows_saved:
+                message += (f"\nDerived CSV: {self.derived_path.name} "
+                            f"({self.derived_rows_saved} snapshots)")
+            elif self.derived_save.isChecked():
+                message += "\nDerived CSV: no snapshots were ready before recording ended."
+        self.health.setText(message)
+        self.sync_preview()
         self.refresh_sessions()
         if saved and self.cfg["auto_upload"]:
             meta = json.loads(Path(saved).with_suffix(".json").read_text())

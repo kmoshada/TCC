@@ -51,6 +51,10 @@ The ping interval is 10 ms (about 100 frames/s). For machine vibration above abo
 3. Set **Stop after** and **Start delay**. A stop time of 0 records until you press **Stop**.
 4. Click **Start recording**.
 5. Watch frames/s, lost and bad counts. Tick **Show live view** if you want plots.
+6. Optionally tick **Save derived CSV** and choose a snapshot interval. This writes
+   processed snapshots beside the raw recording as `<recording>_derived.csv`.
+   The checkbox can be toggled while recording; derived snapshots are only saved
+   while it is checked.
 
 Use one label per session. Agree what each label number means and write it down here:
 
@@ -107,6 +111,9 @@ Each session creates two files named `machine_Llabel_date_time`:
 
 - **CSV:** one row per frame: `pc_time, label, id, rssi, rate, noise_floor, channel, ts_us, sig_len, rx_state, len, first_word, d0, d1, ...`
 - **JSON:** machine, label, note, duration, frames, lost frames, frame rate, quality and upload status.
+- **Derived CSV** (optional): one processed window per interval, with JSON arrays
+  for CSI amplitude, Hampel and band-pass output, PC1 and FFT, plus RSSI, dominant
+  frequency and RMS activity. It is not uploaded with the raw session.
 
 The upload is a `multipart/form-data` POST with the CSV in the file field and the JSON text in the metadata field. Any successful HTTP status counts as uploaded.
 

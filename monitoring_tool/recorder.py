@@ -72,7 +72,7 @@ def run(cfg, path, meta, stop, preview, out):
                         amp[:2] = 0.0
                     if amp.any():  # scale each frame so level jumps do not hide changes
                         mean = amp[amp > 0].mean()
-                        points.append([t, mean, *(amp / mean)])
+                        points.append([t, mean, v[1], *amp])
             s["elapsed"] = now - start
             if now - tick >= 0.5:
                 s["rate"] = (s["frames"] - tick_frames) / (now - tick)
